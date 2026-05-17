@@ -1,0 +1,8 @@
+{
+  "name": "Chino Gran Rio",
+  "description": "Auténtica comida china en Trapagaran. Chino Gran Rio, tradición familiar con platos para recoger y reserva telefónica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
